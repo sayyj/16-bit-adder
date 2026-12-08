@@ -1,0 +1,13 @@
+# 16-bit Adder
+
+A 16-bit adder built from full adders, designed in Verilog and verified with testbenches.
+
+## Files
+- `full_adder.v`: 1-bit full adder
+- `adder16.v`: 16-bit adder built from full adders
+- `adder16_tb.v`: self-checking testbench
+- `adder16_demo_tb.v`: demo testbench that generates the waveform
+- `adder16_rtl.dot`: RTL schematic
+- `adder_demo.vcd`: simulation waveform (open in GTKWave)
+
+## How to run
