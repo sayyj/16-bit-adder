@@ -11,3 +11,6 @@ A 16-bit adder built from full adders in Verilog and verified with testbenches.
 - `adder_demo.vcd`: simulation waveform (open in GTKWave)
 
 ## How to run
+
+    iverilog -o adder_sim full_adder.v adder16.v adder16_tb.v
+    vvp adder_sim
