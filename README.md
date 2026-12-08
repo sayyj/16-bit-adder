@@ -14,3 +14,11 @@ A 16-bit adder built from full adders in Verilog and verified with testbenches.
 
     iverilog -o adder_sim full_adder.v adder16.v adder16_tb.v
     vvp adder_sim
+
+## Simulation waveform
+
+![Adder waveform](images/adder_waveform.png)
+
+## Layout
+
+![Adder layout](images/adder_layout.png)
